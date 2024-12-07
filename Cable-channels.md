@@ -76,7 +76,19 @@ preview_command = 'git show -p --stat --pretty=fuller --color=always {0}'
 
 
 # MacOS-specific
-🚧 In construction 🚧 
+## Homebrew
+<details>
+<summary> brew list </summary>
+
+```toml
+[[cable_channel]]
+name = "Brew list"
+source_command = 'brew list --versions'
+preview_command = 'brew info {0}'
+```
+<img width="2557" alt="Screenshot 2024-12-07 at 14 20 25" src="https://github.com/user-attachments/assets/2e55ddb9-c77e-4e1a-b322-03861497db9a">
+
+</details>
 
 # Linux-specific
 🚧 In construction 🚧 
