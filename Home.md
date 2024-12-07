@@ -4,4 +4,4 @@
 
 ## Pages
 * 📺 [General recipes](): tips and tricks to make your life easier using `tv`
-* 🍿 [Cable TV](): pick and choose from a community maintained list of cable channels
+* 🍿 [Cable TV](https://github.com/alexpasmantier/television/wiki/Cable-channels): pick and choose from a community maintained list of cable channels
