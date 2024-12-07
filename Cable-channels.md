@@ -42,7 +42,38 @@ This would add two new cable channels to `television` available using the remote
 </details>
 
 # General purpose
-🚧 In construction 🚧 
+## Git
+<details>
+  <summary>
+    logs
+  </summary>
+
+```toml
+[[cable_channel]]
+name = "Git log"
+source_command = 'git log --oneline --date=short --pretty="format:%h %s %an %cd" "$@"'
+preview_command = 'git show -p --stat --pretty=fuller --color=always {0}'
+```
+<img width="2556" alt="Screenshot 2024-12-07 at 13 16 24" src="https://github.com/user-attachments/assets/a2244026-46dc-477c-9afc-552556f76194">
+
+</details>
+
+<details>
+    <summary> branches </summary>
+
+```toml
+[[cable_channel]]
+name = "Git branch"
+source_command = 'git --no-pager branch --all --format="%(refname:short)"'
+preview_command = 'git show -p --stat --pretty=fuller --color=always {0}'
+```
+
+<img width="2556" alt="Screenshot 2024-12-07 at 13 40 13" src="https://github.com/user-attachments/assets/74890599-c6b4-4ee9-91e2-cd60864e6c5e">
+
+</details>
+
+
+
 
 # MacOS-specific
 🚧 In construction 🚧 
