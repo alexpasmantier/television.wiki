@@ -1,6 +1,6 @@
 # Welcome to the `television` wiki!
 
-![television.png](https://github.com/user-attachments/assets/cffc3556-c9f3-4704-8303-8bddf661d139)
+![television.png](https://github.com/user-attachments/assets/a0fd70a9-ea26-452a-b235-cbce8aeed67f)
 
 ## Pages
 * 📺 [General recipes](): tips and tricks to make your life easier using `tv`
