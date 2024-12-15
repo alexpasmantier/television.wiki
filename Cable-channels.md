@@ -50,7 +50,7 @@ This would add two new cable channels to `television` available using the remote
 
 ```toml
 [[cable_channel]]
-name = "Git log"
+name = "git-log"
 source_command = 'git log --oneline --date=short --pretty="format:%h %s %an %cd" "$@"'
 preview_command = 'git show -p --stat --pretty=fuller --color=always {0}'
 ```
@@ -63,7 +63,7 @@ preview_command = 'git show -p --stat --pretty=fuller --color=always {0}'
 
 ```toml
 [[cable_channel]]
-name = "Git branch"
+name = "git-branch"
 source_command = 'git --no-pager branch --all --format="%(refname:short)"'
 preview_command = 'git show -p --stat --pretty=fuller --color=always {0}'
 ```
@@ -72,7 +72,29 @@ preview_command = 'git show -p --stat --pretty=fuller --color=always {0}'
 
 </details>
 
+<details>
+    <summary> files </summary>
 
+```toml
+[[cable_channel]]
+name = "git-files"
+source_command = 'git ls-files'
+preview_command = 'bat -n --color=always {}'
+```
+
+</details>
+
+<details>
+    <summary> reflog </summary>
+
+```toml
+[[cable_channel]]
+name = "git-reflog"
+source_command = 'git reflog'
+preview_command = 'git show -p --stat --pretty=fuller --color=always {0}'
+```
+
+</details>
 
 
 # MacOS-specific
