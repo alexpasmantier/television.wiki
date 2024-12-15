@@ -1,8 +1,13 @@
 ## Useful aliases
 ### Git
-cd into any git repository
+cd into a git repository on your system
 ```bash
 cd `tv git-repos`
+```
+
+checkout a branch (using the `git-branch` cable channel)
+```bash
+git checkout `tv git-branch`
 ```
 
 ### Opening files
