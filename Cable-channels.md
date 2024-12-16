@@ -96,6 +96,33 @@ preview_command = 'git show -p --stat --pretty=fuller --color=always {0}'
 
 </details>
 
+## Docker
+
+<details>
+    <summary> images </summary>
+
+```toml
+[[cable_channel]]
+name = "docker-images"
+source_command = 'docker image list --format "{{.ID}} {{.Repository}}\t{{.Tag}}\t{{.Size}}"'
+preview_command = 'docker image inspect {0} | jq -C'
+```
+
+</details>
+
+## S3
+
+<details>
+    <summary> buckets </summary>
+
+```toml
+[[cable_channel]]
+name = "s3-buckets"
+source_command = 'aws s3 ls | cut -d " " -f 3'
+preview_command = 'aws s3 ls s3://{0}'
+```
+
+</details>
 
 # MacOS-specific
 ## Homebrew
