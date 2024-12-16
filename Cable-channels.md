@@ -7,17 +7,19 @@ A provider file is a `*channels.toml` file that contains cable channel prototype
 **my-custom-channels.toml**
 ```toml
 [[cable_channel]]
-name = "Git log"
+name = "git-log"
 source_command = 'git log --oneline --date=short --pretty="format:%h %s %an %cd" "$@"'
 preview_command = 'git show -p --stat --pretty=fuller --color=always {0}'
 
 [[cable_channel]]
-name = "My dotfiles"
+name = "my-dotfiles"
 source_command = 'fd -t f . $HOME/.config'
 preview_command = 'bat -n --color=always {0}'
 ```
 
-This would add two new cable channels to `television` available using the remote control mode:
+This would add two new cable channels to `television` available:
+- through the cli `tv my-dotfiles` or `tv git-log`
+- using the remote control mode as shown below
 
 ![cable channels](https://github.com/alexpasmantier/television/blob/main/assets/cable_channels.png "Cable channels")
 
