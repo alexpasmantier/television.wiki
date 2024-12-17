@@ -13,7 +13,7 @@ git checkout `tv git-branch`
 ### Opening files
 opening any file in your default editor
 ```bash
-open `tv`
+tv | xargs -I {} open {}
 ```
 using vscode
 ```bash
