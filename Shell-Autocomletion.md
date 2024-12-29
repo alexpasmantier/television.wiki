@@ -1,5 +1,3 @@
-# Shell integration
-
 ![tv-shell-integration-1080-optimized](https://github.com/user-attachments/assets/70d4ec4c-1e96-4ff4-bd55-2a97069adf14)
 
 ## Zsh
