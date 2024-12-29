@@ -12,36 +12,52 @@ source_command = 'git log --oneline --date=short --pretty="format:%h %s %an %cd"
 preview_command = 'git show -p --stat --pretty=fuller --color=always {0}'
 
 [[cable_channel]]
-name = "my-dotfiles"
+name = "dotfiles"
 source_command = 'fd -t f . $HOME/.config'
-preview_command = 'bat -n --color=always {0}'
+preview_command = ':files:'
 ```
 
-This would add two new cable channels to `television` available:
+This would add two new cable channels to `television`:
+- a `git-log` channel, using the specified `source_command` to get its entries and using the `preview_command` to generate previews
+- a `dotfiles` channel, using the specified `source_command` to get its entries and using tv's builtin `files` previewer
+
+These cable channels are accessible:
 - through the cli `tv my-dotfiles` or `tv git-log`
 - using the remote control mode as shown below
 
 ![cable channels](https://github.com/alexpasmantier/television/blob/main/assets/cable_channels.png "Cable channels")
 
-<details>
+## Cable channel prototypes spec
+```[[cable_channel]]
+name = String
+source_command = String
+preview_command = Option<String>
+preview_delimiter = Option<String>
+```
+> [!TIP]
+> **`preview_command` may be:**
+> * a shell command that produces an output given the selected entry (or a segment of it)
+> * a reference to a builtin previewer formatted as `:previewer:` where `previewer` is one of the following:
+>   * `files` (syntax highlighted content)
+>   * `env` (environment variable values)
+>   * `basic` (the full entry string)
 
-  <summary>Deciding which part of the source command output to pass to the previewer:</summary>
-
-  By default, each line of the source command can be passed to the previewer using `{}`. 
-
-  If you wish to pass only a part of the output to the previewer, you may do so by specifying the `preview_delimiter` to use as a separator and refering to the desired part using the corresponding index.
-
-  **Example:**
-  ```toml
-  [[cable_channel]]
-  name = "Disney channel"
-  source_command = 'echo "one:two:three:four" && echo "five:six:seven:eight"'
-  preview_command = 'echo {2}'
-  preview_delimiter = ':'
-  # which will pass "three" and "seven" to the preview command
-  ```
-
-</details>
+> [!TIP] 
+> **Deciding which part of the source command output to pass to the previewer:**
+> 
+> By default, each line of the source command can be passed to the previewer using `{}`. 
+> 
+> If you wish to pass only a part of the output to the previewer, you may do so by specifying the `preview_delimiter` to use as a separator and refering to the desired part using the corresponding index.
+> 
+> **Example:**
+> ```toml
+> [[cable_channel]]
+> name = "Disney channel"
+> source_command = 'echo "one:two:three:four" && echo "five:six:seven:eight"'
+> preview_command = 'echo {2}'
+> preview_delimiter = ':'
+> # which will pass "three" and "seven" to the preview command
+> ```
 
 # General purpose
 ## Git
