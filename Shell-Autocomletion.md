@@ -1,4 +1,8 @@
-![tv-shell-integration-1080-optimized](https://github.com/user-attachments/assets/70d4ec4c-1e96-4ff4-bd55-2a97069adf14)
+
+
+https://github.com/user-attachments/assets/9cfa53e8-8015-457f-8d8d-f223e42e20a6
+
+
 
 ## Zsh
 To enable shell integration for zsh, run:
