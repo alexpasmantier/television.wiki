@@ -1,7 +1,7 @@
 Television can integrate with your shell to provide smart autocompletion based on the commands you start typing.
 
 
-https://github.com/user-attachments/assets/9cfa53e8-8015-457f-8d8d-f223e42e20a6
+https://github.com/user-attachments/assets/4eedc446-17fb-4081-a4e5-4041ed6d160f
 
 ## Enabling shell integration
 ### Zsh
