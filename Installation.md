@@ -1,5 +1,7 @@
 # Installation
 
+<img width="300" alt="tv-version" src="https://github.com/user-attachments/assets/b31e7495-89c8-4227-83bd-53919c5222e4" />
+
 ## Homebrew
 ```bash
 brew install television
