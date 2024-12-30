@@ -59,12 +59,14 @@ preview_delimiter = Option<String>
 > # which will pass "three" and "seven" to the preview command
 > ```
 
-# General purpose
+# Cable Channels Guide
+What follows is a list of cable channels you may pick and choose from for your own use.
+
+> [!NOTE]
+> **This list is maintained by the community, so feel free to contribute your own ideas too! 😊**
+
 ## Git
-<details>
-  <summary>
-    logs
-  </summary>
+### logs
 
 ```toml
 [[cable_channel]]
@@ -74,11 +76,8 @@ preview_command = 'git show -p --stat --pretty=fuller --color=always {0}'
 ```
 <img width="2556" alt="Screenshot 2024-12-07 at 13 16 24" src="https://github.com/user-attachments/assets/a2244026-46dc-477c-9afc-552556f76194">
 
-</details>
 
-<details>
-    <summary> branches </summary>
-
+### branches
 ```toml
 [[cable_channel]]
 name = "git-branch"
@@ -88,10 +87,7 @@ preview_command = 'git show -p --stat --pretty=fuller --color=always {0}'
 
 <img width="2556" alt="Screenshot 2024-12-07 at 13 40 13" src="https://github.com/user-attachments/assets/74890599-c6b4-4ee9-91e2-cd60864e6c5e">
 
-</details>
-
-<details>
-    <summary> files </summary>
+### files
 
 ```toml
 [[cable_channel]]
@@ -99,11 +95,7 @@ name = "git-files"
 source_command = 'git ls-files'
 preview_command = 'bat -n --color=always {}'
 ```
-
-</details>
-
-<details>
-    <summary> reflog </summary>
+### reflog
 
 ```toml
 [[cable_channel]]
@@ -112,12 +104,30 @@ source_command = 'git reflog'
 preview_command = 'git show -p --stat --pretty=fuller --color=always {0}'
 ```
 
-</details>
+## Shell history
+### zsh
+```toml
+[[cable_channel]]
+name = "zsh-history"
+source_command = "tail -r $HOME/.zsh_history | cut -d\";\" -f 2-"
+```
+
+### bash
+```toml
+[[cable_channel]]
+name = "bash-history"
+source_command = "tail -r $HOME/.bash_history"
+```
+
+### fish
+```toml
+[[cable_channel]]
+name = "fish-history"
+source_command = "fish -c 'history'"
+```
 
 ## Docker
-
-<details>
-    <summary> images </summary>
+### images
 
 ```toml
 [[cable_channel]]
@@ -126,12 +136,8 @@ source_command = 'docker image list --format "{{.ID}} {{.Repository}}\t{{.Tag}}\
 preview_command = 'docker image inspect {0} | jq -C'
 ```
 
-</details>
-
 ## S3
-
-<details>
-    <summary> buckets </summary>
+### buckets
 
 ```toml
 [[cable_channel]]
@@ -140,12 +146,8 @@ source_command = 'aws s3 ls | cut -d " " -f 3'
 preview_command = 'aws s3 ls s3://{0}'
 ```
 
-</details>
-
-# MacOS-specific
 ## Homebrew
-<details>
-<summary> brew list </summary>
+### brew list
 
 ```toml
 [[cable_channel]]
@@ -154,11 +156,3 @@ source_command = 'brew list --versions'
 preview_command = 'brew info {0}'
 ```
 <img width="2557" alt="Screenshot 2024-12-07 at 14 20 25" src="https://github.com/user-attachments/assets/2e55ddb9-c77e-4e1a-b322-03861497db9a">
-
-</details>
-
-# Linux-specific
-🚧 In construction 🚧 
-
-# Windows-specific
-🚧 In construction 🚧 
