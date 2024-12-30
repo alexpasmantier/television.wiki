@@ -13,8 +13,8 @@ pacman -S television
 
 ## Debian-based (Debian, Ubuntu, Pop!_OS, Linux Mint, etc.)
 ```bash
-curl -LO https://github.com/alexpasmantier/television/releases/download/0.8.0/television_0.8.0-1_amd64.deb
-sudo dpkg -i television_0.8.0-1_amd64.deb
+curl -LO https://github.com/alexpasmantier/television/releases/download/0.8.1/television_0.8.1-1_amd64.deb
+sudo dpkg -i television_0.8.1-1_amd64.deb
 ```
 
 ## Conda-forge (cross-platform)
