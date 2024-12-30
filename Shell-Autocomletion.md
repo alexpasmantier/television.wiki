@@ -3,6 +3,10 @@ Television can integrate with your shell to provide smart autocompletion based o
 
 https://github.com/user-attachments/assets/4eedc446-17fb-4081-a4e5-4041ed6d160f
 
+## Keybindings
+- <kbd>Ctrl</kbd>-<kbd>R</kbd>: shell history
+- <kbd>Ctrl</kbd>-<kbd>T</kbd>: smart autocompletion for the current prompt command
+
 ## Enabling shell integration
 ### Zsh
 To enable shell integration for zsh, run:
@@ -14,9 +18,25 @@ And then restart your shell or run:
 source ~/.zshrc
 ```
 
-Hitting <kbd>Ctrl-T</kbd> in your shell will now open `tv` for autocompletion.
+### Bash
+To enable shell integration for bash, run:
+```bash
+echo 'eval "$(tv init bash)"' >> ~/.bashrc
+```
+And then restart your shell or run:
+```bash
+source ~/.bashrc
+```
 
-*Support for other shells is coming soon.*
+### Fish
+To enable shell integration for fish, add:
+```bash
+tv init fish | source
+```
+to your `is-interactive` block in your `~/.config/fish/config.fish` file and then restart your shell.
+
+
+*Support for NuShell is coming soon.*
 
 ## Configuring autocompletion
 Shell integration works by setting a dedicated shell keybinding that launches tv with the current prompt buffer so that tv may guess which channel (builtin or cable) is the most appropriate.
@@ -46,9 +66,6 @@ The default configuration is as follows:
 
 ```toml
 [shell_integration.commands]
-
-# shell history (according to your shell)
-"" = "zsh-history"
 
 # environment variables
 "export" = "env"
