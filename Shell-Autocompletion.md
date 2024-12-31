@@ -36,7 +36,7 @@ tv init fish | source
 to your `is-interactive` block in your `~/.config/fish/config.fish` file and then restart your shell.
 
 
-*Support for NuShell is coming soon.*
+*Support for Nushell is coming soon.*
 
 ## Configuring autocompletion
 Shell integration works by setting a dedicated shell keybinding that launches tv with the current prompt buffer so that tv may guess which channel (builtin or cable) is the most appropriate.
