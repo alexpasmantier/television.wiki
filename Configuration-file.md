@@ -1,4 +1,4 @@
-**Default configuration: [config.toml](./.config/config.toml)**
+**Default configuration: [config.toml](https://github.com/alexpasmantier/television/blob/main/.config/config.toml)**
 
 Locations where `television` expects the configuration files to be located for each platform:
 
