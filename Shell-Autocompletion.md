@@ -39,7 +39,7 @@ to your `is-interactive` block in your `~/.config/fish/config.fish` file and the
 *Support for Nushell is coming soon.*
 
 ## Configuring autocompletion
-Shell integration works by setting a dedicated shell keybinding that launches tv with the current prompt buffer so that tv may guess which channel (builtin or cable) is the most appropriate.
+Shell integration works by setting a dedicated shell keybinding that launches `tv` with the current prompt buffer so that `tv` may guess which channel (builtin or cable) is the most appropriate.
 
 Which channel gets effectively chosen for different commands can be tweaked in the `shell_integration` section of the [configuration file](https://github.com/alexpasmantier/television/wiki/Configuration-file):
 ```toml
