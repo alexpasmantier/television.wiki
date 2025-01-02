@@ -1,6 +1,6 @@
 This section is meant as a community-driven list of user workflows and ways to use television in different contexts to inspire others.
 
-## Zed Editor File Finder
+### Zed Editor File Finder
 
 This is a drop-in file editor setup for the [zed editor](https://zed.dev/) leveraging television, a task, and keybinding.
 
