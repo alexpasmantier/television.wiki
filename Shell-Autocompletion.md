@@ -1,7 +1,6 @@
 Television can integrate with your shell to provide smart autocompletion based on the commands you start typing.
 
-
-https://github.com/user-attachments/assets/4eedc446-17fb-4081-a4e5-4041ed6d160f
+![tv-shell-integration](https://github.com/user-attachments/assets/6292db26-8fcf-4874-ac9d-c9baedc70ff1)
 
 ## Keybindings
 - <kbd>Ctrl</kbd>-<kbd>R</kbd>: shell history
