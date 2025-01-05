@@ -24,7 +24,7 @@ using vim
 vim `tv`
 ```
 
-### Dynamically Update Theme (light/dark mode)
+## Dynamically Update Theme (light/dark mode)
 
 Television has both UI and syntax themes that need to be updated. One way to update those themes via scripting is to reference an "adaptive" theme in the television config and change the symlink to those theme files.
 
