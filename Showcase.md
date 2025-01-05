@@ -4,6 +4,8 @@ This section is meant as a community-driven list of user workflows and ways to u
 
 This is a drop-in file editor setup for the [zed editor](https://zed.dev/) leveraging television, a task, and keybinding.
 
+![tv-zed-editor-compressed](https://github.com/user-attachments/assets/fc50f835-a282-438a-bbad-507320017765)
+
 1. Install television
 2. Add a task for a file finder
 
@@ -29,7 +31,4 @@ This is a drop-in file editor setup for the [zed editor](https://zed.dev/) lever
 ],
 ```
 
-This should result in an interaction similar to...
-
-https://github.com/user-attachments/assets/d05e5bc4-f020-4338-aa6e-a3832c95ad32
-
+This should result in an interaction similar to the GIF above.
