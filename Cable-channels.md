@@ -25,7 +25,7 @@ These cable channels are accessible:
 - through the cli `tv my-dotfiles` or `tv git-log`
 - using the remote control mode as shown below
 
-![cable channels](https://github.com/alexpasmantier/television/blob/main/assets/cable_channels.png "Cable channels")
+<img width="1465" alt="Cable channels" src="https://github.com/user-attachments/assets/0f30b3c2-140d-4865-8d2e-0175d481073c" />
 
 ## Cable channel prototypes spec
 ```[[cable_channel]]
@@ -74,7 +74,7 @@ name = "git-log"
 source_command = 'git log --oneline --date=short --pretty="format:%h %s %an %cd" "$@"'
 preview_command = 'git show -p --stat --pretty=fuller --color=always {0}'
 ```
-<img width="2556" alt="Screenshot 2024-12-07 at 13 16 24" src="https://github.com/user-attachments/assets/a2244026-46dc-477c-9afc-552556f76194">
+<img width="1465" alt="Cable channels" src="https://github.com/user-attachments/assets/0f30b3c2-140d-4865-8d2e-0175d481073c" />
 
 
 ### branches
@@ -84,8 +84,7 @@ name = "git-branch"
 source_command = 'git --no-pager branch --all --format="%(refname:short)"'
 preview_command = 'git show -p --stat --pretty=fuller --color=always {0}'
 ```
-
-<img width="2556" alt="Screenshot 2024-12-07 at 13 40 13" src="https://github.com/user-attachments/assets/74890599-c6b4-4ee9-91e2-cd60864e6c5e">
+<img width="1465" alt="branches" src="https://github.com/user-attachments/assets/75519e04-11c8-46b8-9bc8-0e3c1e1c9784" />
 
 ### files
 
