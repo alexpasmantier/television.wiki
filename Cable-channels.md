@@ -66,7 +66,7 @@ What follows is a list of cable channels you may pick and choose from for your o
 > **This list is maintained by the community, so feel free to contribute your own ideas too! 😊**
 
 ## 🍿 Git
-### logs
+### `logs`
 
 ```toml
 [[cable_channel]]
@@ -77,7 +77,7 @@ preview_command = 'git show -p --stat --pretty=fuller --color=always {0}'
 <img width="1465" alt="Cable channels" src="https://github.com/user-attachments/assets/0f30b3c2-140d-4865-8d2e-0175d481073c" />
 
 
-### branches
+### `branches`
 ```toml
 [[cable_channel]]
 name = "git-branch"
@@ -86,7 +86,7 @@ preview_command = 'git show -p --stat --pretty=fuller --color=always {0}'
 ```
 <img width="1465" alt="branches" src="https://github.com/user-attachments/assets/75519e04-11c8-46b8-9bc8-0e3c1e1c9784" />
 
-### diff
+### `diff`
 ```toml
 [[cable_channel]]
 name = "git-diff"
@@ -94,7 +94,7 @@ source_command = "git diff --name-only"
 preview_command = "git diff --color=always {0}"
 ```
 
-### files
+### `files`
 
 ```toml
 [[cable_channel]]
@@ -102,7 +102,7 @@ name = "git-files"
 source_command = 'git ls-files'
 preview_command = 'bat -n --color=always {}'
 ```
-### reflog
+### `reflog`
 
 ```toml
 [[cable_channel]]
@@ -112,21 +112,21 @@ preview_command = 'git show -p --stat --pretty=fuller --color=always {0}'
 ```
 
 ## 🍿 Shell history
-### zsh
+### `zsh`
 ```toml
 [[cable_channel]]
 name = "zsh-history"
 source_command = "tail -r $HOME/.zsh_history | cut -d\";\" -f 2-"
 ```
 
-### bash
+### `bash`
 ```toml
 [[cable_channel]]
 name = "bash-history"
 source_command = "tail -r $HOME/.bash_history"
 ```
 
-### fish
+### `fish`
 ```toml
 [[cable_channel]]
 name = "fish-history"
@@ -134,7 +134,7 @@ source_command = "fish -c 'history'"
 ```
 
 ## 🍿 files
-### Dotfiles
+### `dotfiles`
 ```toml
 [[cable_channel]]
 name = "dotfiles"
@@ -143,7 +143,7 @@ preview_command = ":files:"
 ```
 
 ## 🍿 Docker
-### images
+### `images`
 
 ```toml
 [[cable_channel]]
@@ -153,7 +153,7 @@ preview_command = 'docker image inspect {0} | jq -C'
 ```
 
 ## 🍿 S3
-### buckets
+### `buckets`
 
 ```toml
 [[cable_channel]]
@@ -163,7 +163,7 @@ preview_command = 'aws s3 ls s3://{0}'
 ```
 
 ## 🍿 Homebrew
-### brew list
+### `brew list`
 
 ```toml
 [[cable_channel]]
