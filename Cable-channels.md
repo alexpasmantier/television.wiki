@@ -86,6 +86,14 @@ preview_command = 'git show -p --stat --pretty=fuller --color=always {0}'
 ```
 <img width="1465" alt="branches" src="https://github.com/user-attachments/assets/75519e04-11c8-46b8-9bc8-0e3c1e1c9784" />
 
+### diff
+```toml
+[[cable_channel]]
+name = "git-diff"
+source_command = "git diff --name-only"
+preview_command = "git diff --color=always {0}"
+```
+
 ### files
 
 ```toml
@@ -123,6 +131,15 @@ source_command = "tail -r $HOME/.bash_history"
 [[cable_channel]]
 name = "fish-history"
 source_command = "fish -c 'history'"
+```
+
+## files
+### Dotfiles
+```toml
+[[cable_channel]]
+name = "dotfiles"
+source_command = "fd -t f . $HOME/.config"
+preview_command = ":files:"
 ```
 
 ## Docker
