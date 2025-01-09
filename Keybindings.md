@@ -5,6 +5,7 @@ Default keybindings are as follows:
 | <kbd>↑</kbd> / <kbd>↓</kbd> or <kbd>Ctrl</kbd> + <kbd>p</kbd> / <kbd>n</kbd> or <kbd>Ctrl</kbd> + <kbd>k</kbd> / <kbd>j</kbd> | Navigate through the list of entries |
 | <kbd>Ctrl</kbd> + <kbd>u</kbd> / <kbd>d</kbd> | Scroll the preview pane up / down |
 | <kbd>Enter</kbd> | Select the current entry |
+| <kbd>Tab</kbd> / <kbd>BackTab</kbd> | Toggle selection and move to next / previous entry |
 | <kbd>Ctrl</kbd> + <kbd>y</kbd> | Copy the selected entry to the clipboard |
 | <kbd>Ctrl</kbd> + <kbd>r</kbd> | Toggle remote control mode |
 | <kbd>Ctrl</kbd> + <kbd>s</kbd> | Toggle send to channel mode |
