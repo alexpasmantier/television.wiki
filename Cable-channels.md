@@ -65,7 +65,7 @@ What follows is a list of cable channels you may pick and choose from for your o
 > [!NOTE]
 > **This list is maintained by the community, so feel free to contribute your own ideas too! 😊**
 
-## Git
+## 🍿 Git
 ### logs
 
 ```toml
@@ -111,7 +111,7 @@ source_command = 'git reflog'
 preview_command = 'git show -p --stat --pretty=fuller --color=always {0}'
 ```
 
-## Shell history
+## 🍿 Shell history
 ### zsh
 ```toml
 [[cable_channel]]
@@ -133,7 +133,7 @@ name = "fish-history"
 source_command = "fish -c 'history'"
 ```
 
-## files
+## 🍿 files
 ### Dotfiles
 ```toml
 [[cable_channel]]
@@ -142,7 +142,7 @@ source_command = "fd -t f . $HOME/.config"
 preview_command = ":files:"
 ```
 
-## Docker
+## 🍿 Docker
 ### images
 
 ```toml
@@ -152,7 +152,7 @@ source_command = 'docker image list --format "{{.ID}} {{.Repository}}\t{{.Tag}}\
 preview_command = 'docker image inspect {0} | jq -C'
 ```
 
-## S3
+## 🍿 S3
 ### buckets
 
 ```toml
@@ -162,7 +162,7 @@ source_command = 'aws s3 ls | cut -d " " -f 3'
 preview_command = 'aws s3 ls s3://{0}'
 ```
 
-## Homebrew
+## 🍿 Homebrew
 ### brew list
 
 ```toml
