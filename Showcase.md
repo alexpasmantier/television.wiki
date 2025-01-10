@@ -32,3 +32,9 @@ This is a drop-in file editor setup for the [zed editor](https://zed.dev/) lever
 ```
 
 This should result in an interaction similar to the GIF above.
+
+### Vim/Neovim plugin
+credit: https://github.com/prabirshrestha/tv.vim
+
+![tv.vim](https://github.com/user-attachments/assets/c2a1dc2a-55d0-4b7b-9ac9-f04a5ac0cb33)
+
