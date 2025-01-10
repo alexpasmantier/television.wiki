@@ -13,8 +13,10 @@ pacman -S television
 
 ## Debian-based (Debian, Ubuntu, Pop!_OS, Linux Mint, etc.)
 ```bash
-curl -LO https://github.com/alexpasmantier/television/releases/download/0.8.7/television_0.8.7-1_amd64.deb
-sudo dpkg -i television_0.8.7-1_amd64.deb
+VER=`curl -s "https://api.github.com/repos/alexpasmantier/television/releases/latest" | grep '"tag_name":' | sed -E 's/.*"tag_name": "([^"]+)".*/\1/'
+curl -LO https://github.com/alexpasmantier/television/releases/download/$VER/television_$VER-1_amd64.deb
+echo $VER
+sudo dpkg -i television_$VER-1_amd64.deb
 ```
 
 > [!TIP]
