@@ -1,6 +1,14 @@
 
 <img width="200" alt="tv-version" src="https://github.com/user-attachments/assets/b31e7495-89c8-4227-83bd-53919c5222e4" />
 
+## Nix
+
+Television is [available on `nixpkgs`](https://github.com/NixOS/nixpkgs/blob/master/pkgs/by-name/te/television/package.nix)
+
+```bash
+nix run nixpkgs#television
+```
+
 ## Homebrew
 ```bash
 brew install television
