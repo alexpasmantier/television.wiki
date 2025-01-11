@@ -172,3 +172,14 @@ source_command = 'brew list --versions'
 preview_command = 'brew info {0}'
 ```
 <img width="2557" alt="Screenshot 2024-12-07 at 14 20 25" src="https://github.com/user-attachments/assets/2e55ddb9-c77e-4e1a-b322-03861497db9a">
+
+## 🍿 Tmux
+### `sessions`
+```toml
+[[cable_channel]]
+name = "tmux list-sessions"
+source_command = 'tmux list-sessions'
+preview_command = 'tmux list-windows -t {0}'
+```
+
+To select a session to attach to `tmux attach -t $(tmux list-sessions | tv --preview 'tmux list-windows -t {0}' | cut -d':' -f1)`
