@@ -14,6 +14,12 @@ nix run nixpkgs#television
 brew install television
 ```
 
+## Scoop
+```bash
+scoop bucket add extras
+scoop install television
+```
+
 ## Arch Linux
 ```bash
 pacman -S television
