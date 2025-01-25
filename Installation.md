@@ -25,6 +25,12 @@ scoop install television
 pacman -S television
 ```
 
+## 📦  Chimera Linux
+```bash
+apk add chimera-repo-user
+apk add television
+```
+
 ## 📦  Debian-based (Debian, Ubuntu, Pop!_OS, Linux Mint, etc.)
 ```bash
 VER=`curl -s "https://api.github.com/repos/alexpasmantier/television/releases/latest" | grep '"tag_name":' | sed -E 's/.*"tag_name": "([^"]+)".*/\1/'`
