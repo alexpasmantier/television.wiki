@@ -27,7 +27,7 @@ These cable channels are accessible:
 
 <img width="1465" alt="Cable channels" src="https://github.com/user-attachments/assets/0f30b3c2-140d-4865-8d2e-0175d481073c" />
 
-## 📘  Cable channel prototypes spec
+# 📘  Cable channel prototypes spec
 ```[[cable_channel]]
 name = String
 source_command = String
@@ -59,7 +59,7 @@ preview_delimiter = Option<String>
 > # which will pass "three" and "seven" to the preview command
 > ```
 
-## 📺  Cable Channels Guide
+# 📺  Cable Channels Guide
 What follows is a list of cable channels you may pick and choose from for your own use.
 
 > [!NOTE]
