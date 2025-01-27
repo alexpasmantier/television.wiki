@@ -75,4 +75,4 @@ or
 
 > This optimizations can also be applied to [file finder](https://github.com/alexpasmantier/television/wiki/Showcase#--zed-editor-file-finder).
 
-Huge thanks to [eddiebergman](https://github.com/eddiebergman) and [thomdabrowski](https://github.com/thomdabrowski) for this optimizations, [original thread](https://github.com/zed-industries/zed/discussions/22581#discussioncomment-11860946)
+Huge thanks to [eddiebergman](https://github.com/eddiebergman) and [thomdabrowski](https://github.com/thomdabrowski) for these optimizations, [original thread](https://github.com/zed-industries/zed/discussions/22581#discussioncomment-11860946)
