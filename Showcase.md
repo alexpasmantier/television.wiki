@@ -78,7 +78,7 @@ https://github.com/user-attachments/assets/5afb94af-f10a-4cac-9f51-0aa97b771bf0
 ```
 You can replace `space f w` with your keybinding
 
-### Improve performance
+#### Improve performance
 If there's a delay before the Live Grep window lauches you can optimize this by spawning it in a different shell, eg. `bash` or `sh`.|
 In the example below zed will use sh to spawn the process:
 
