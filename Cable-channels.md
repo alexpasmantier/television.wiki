@@ -183,3 +183,14 @@ preview_command = 'tmux list-windows -t {0}'
 ```
 
 To select a session to attach to `tmux attach -t $(tmux list-sessions | tv --preview 'tmux list-windows -t {0}' | cut -d':' -f1)`
+
+## ⚙️ Nix
+### 🍿 `nixpkgs`
+See https://github.com/3timeslazy/nix-search-tv
+```toml
+[[cable_channel]]
+name = "nixpkgs"
+source_command = "nix-search-tv print"
+preview_command = "nix-search-tv preview {}"
+```
+[![asciicast](https://asciinema.org/a/AUt4rfSukwSWsrlis7ZNsBP4N.svg)](https://asciinema.org/a/AUt4rfSukwSWsrlis7ZNsBP4N)
