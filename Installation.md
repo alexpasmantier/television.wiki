@@ -20,6 +20,11 @@ scoop bucket add extras
 scoop install television
 ```
 
+## 📦  WinGet
+```pwsh
+winget install --exact --id alexpasmantier.television
+```
+
 ## 📦  Arch Linux
 ```bash
 pacman -S television
