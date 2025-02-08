@@ -1,4 +1,5 @@
 # Welcome to the `television` wiki
 
-![television.png](https://github.com/user-attachments/assets/a0fd70a9-ea26-452a-b235-cbce8aeed67f)
+
+![image](https://github.com/user-attachments/assets/5f05533f-1ce7-431b-9662-4c44a15a7f12)
 
