@@ -1,5 +1,9 @@
 This section is meant as a community-driven list of user workflows and ways to use television in different contexts to inspire others.
 
+### ⭐  VSCode extension
+
+https://marketplace.visualstudio.com/items?itemName=alexpasmantier.television
+
 ### ⭐  Zed Editor File Finder
 
 This is a drop-in file editor setup for the [zed editor](https://zed.dev/) leveraging television, a task, and keybinding.
