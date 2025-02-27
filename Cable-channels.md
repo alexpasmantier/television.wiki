@@ -194,3 +194,27 @@ source_command = "nix-search-tv print"
 preview_command = "nix-search-tv preview {}"
 ```
 [![asciicast](https://asciinema.org/a/AUt4rfSukwSWsrlis7ZNsBP4N.svg)](https://asciinema.org/a/AUt4rfSukwSWsrlis7ZNsBP4N)
+
+## ⚙️ Task Warrior
+### 🍿 `task`
+
+This will allow you to search tasks.  Note that it doesn't handle tasks with quotes in them.  And annotations are not quite right.
+
+```toml
+[[cable_channel]]
+name = "task"
+source_command = "task rc.defaultwidth:500 rc.defaultheight:1000"
+preview_command = "task $(echo {} | awk '/([0-9])/{ print $1 }')"
+
+[[cable_channel]]
+name = "task_complete"
+source_command = "task rc.defaultwidth:500 rc.defaultheight:1000 complete"
+preview_command = "task $(echo {} | awk '/([0-9a-f])/{ print $2 }')"
+```
+
+These aliases will allow you to edit the resulting task: 
+
+```bash
+alias tfz='B=$(tv task | awk '"'"'/([0-9])/{ print $1 }'"'"' ); task edit $B'
+alias tfzc='B=$(tv task_complete | awk '"'"'/([1-9])/{ print $2 }'"'"' ); task edit $B'
+```
