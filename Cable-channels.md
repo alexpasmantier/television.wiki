@@ -203,6 +203,7 @@ name = "guix-packages"
 source_command = "guix package --list-available=.*"
 preview_command = "guix package --show={0}"
 ```
+![Screenshot displaying the search results for Emacs. The main Emacs package is selected, showing its description in the preview.](https://github.com/user-attachments/assets/9670ed0a-5dbb-4876-8011-e87bbbf6740c)
 
 ## ⚙️ Task Warrior
 ### 🍿 `task`
