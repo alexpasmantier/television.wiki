@@ -195,6 +195,15 @@ preview_command = "nix-search-tv preview {}"
 ```
 [![asciicast](https://asciinema.org/a/AUt4rfSukwSWsrlis7ZNsBP4N.svg)](https://asciinema.org/a/AUt4rfSukwSWsrlis7ZNsBP4N)
 
+## ⚙️ Guix
+### 🍿 `guix-packages`
+```toml
+[[cable_channel]]
+name = "guix-packages"
+source_command = "guix package --list-available=.*"
+preview_command = "guix package --show={0}"
+```
+
 ## ⚙️ Task Warrior
 ### 🍿 `task`
 
