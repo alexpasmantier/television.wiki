@@ -205,6 +205,18 @@ preview_command = "guix package --show={0}"
 ```
 ![Screenshot displaying the search results for Emacs. The main Emacs package is selected, showing its description in the preview.](https://github.com/user-attachments/assets/9670ed0a-5dbb-4876-8011-e87bbbf6740c)
 
+## ⚙️ Pacman
+### 🍿 `pacman-pkgs`
+```toml
+[[cable_channel]]
+name = "pacman-pkgs"
+source_command = "pacman -Qe"
+preview_command = "pacman -Qi {0}"
+```
+
+![tv-pacman](https://github.com/user-attachments/assets/2b5ea887-0189-48f3-88c2-59376fb5c966)
+
+
 ## ⚙️ Task Warrior
 ### 🍿 `task`
 
