@@ -17,7 +17,7 @@ This is a drop-in file editor setup for the [zed editor](https://zed.dev/) lever
 ```jsonc
 {
   "label": "File Finder",
-  "command": "zeditor $(tv files)",
+  "command": "zed $(tv files)",
   "hide": "always",
   "allow_concurrent_runs": true,
   "use_new_terminal": true
