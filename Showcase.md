@@ -17,7 +17,7 @@ This is a drop-in file editor setup for the [zed editor](https://zed.dev/) lever
 ```jsonc
 {
   "label": "File Finder",
-  "command": "zeditor \"$(tv files)\"",
+  "command": "zeditor $(tv files)",
   "hide": "always",
   "allow_concurrent_runs": true,
   "use_new_terminal": true
@@ -61,7 +61,7 @@ https://github.com/user-attachments/assets/5afb94af-f10a-4cac-9f51-0aa97b771bf0
 ```json
 {
     "label": "Live Grep",
-    "command": "zed \"$(tv text)\"",
+    "command": "zed $(tv text)",
     "hide": "always",
     "allow_concurrent_runs": true,
     "use_new_terminal": true,
@@ -91,7 +91,7 @@ In the example below zed will use sh to spawn the process:
 ```json
   {
     "label": "Live Grep",
-    "command": "zed \"$(tv text)\"",
+    "command": "zed $(tv text)",
     "hide": "always",
     "allow_concurrent_runs": true,
     "use_new_terminal": true,
