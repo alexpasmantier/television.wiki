@@ -13,7 +13,7 @@ preview_command = ":files:"
 ```
 <img width="1010" alt="Screenshot 2025-03-23 at 13 39 26" src="https://github.com/user-attachments/assets/32d526d6-28e9-4080-91ed-dfe8ea7dc78c" />
 
-### Searching for git repos inside hidden directories
+### Searching for `git-repos` inside hidden directories
 
 Depending on your needs, you might need to include hidden directories when crawling for git repositories on your filesystem.
 
