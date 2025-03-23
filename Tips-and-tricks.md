@@ -1,3 +1,19 @@
+## Overriding builtin channels
+You may override builtin channels by defining a cable channel with the same name.
+
+### Showing hidden files on the `files` channel
+
+This might be useful in cases where you'd like a slightly different behavior for some builtin channels, such as showing hidden files for the `files` channel, which would be achieved as follows:
+
+```toml
+[[cable_channel]]
+name = "files"
+source_command = "fd -I -t f"
+preview_command = ":files:"
+```
+<img width="1010" alt="Screenshot 2025-03-23 at 13 39 26" src="https://github.com/user-attachments/assets/32d526d6-28e9-4080-91ed-dfe8ea7dc78c" />
+
+
 
 ## Dynamically Update Theme (light/dark mode)
 
