@@ -142,6 +142,14 @@ source_command = "fd -t f . $HOME/.config"
 preview_command = ":files:"
 ```
 
+### 🍿 `hidden-files`
+```toml
+[[cable_channel]]
+name = "files"
+source_command = "fd -I -t f"
+preview_command = ":files:"
+```
+
 ## ⚙️​ Docker
 ### 🍿 `images`
 
