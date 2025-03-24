@@ -208,10 +208,10 @@ preview_command = "nix-search-tv preview {}"
 ```toml
 [[cable_channel]]
 name = "guix-packages"
-source_command = "guix package --list-available=.*"
+source_command = "guix package --list-available=.* | cut -f 1 | tr -d [:blank:]"
 preview_command = "guix package --show={0}"
 ```
-![Screenshot displaying the search results for Emacs. The main Emacs package is selected, showing its description in the preview.](https://github.com/user-attachments/assets/9670ed0a-5dbb-4876-8011-e87bbbf6740c)
+![Screenshot displaying the search results for Emacs. The main Emacs package is selected, showing its description in the preview.](https://github.com/user-attachments/assets/1d682f39-fa5b-492b-8ea7-cb1a2d9ad8ed)
 
 ## ⚙️ Pacman
 ### 🍿 `pacman-pkgs`
