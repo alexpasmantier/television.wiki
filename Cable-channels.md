@@ -211,7 +211,7 @@ name = "guix-packages"
 source_command = "guix package --list-available=.* | cut -f 1 | tr -d [:blank:]"
 preview_command = "guix package --show={0}"
 ```
-![Screenshot displaying the search results for Emacs. The main Emacs package is selected, showing its description in the preview.](https://github.com/user-attachments/assets/1d682f39-fa5b-492b-8ea7-cb1a2d9ad8ed)
+![Screenshot displaying the search results for Emacs. The main Emacs package is selected, showing its description in the preview.](https://github.com/user-attachments/assets/1135dfab-ffbc-4003-8dec-45aef1c0d52e)
 
 ## ⚙️ Pacman
 ### 🍿 `pacman-pkgs`
