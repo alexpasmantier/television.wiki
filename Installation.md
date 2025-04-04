@@ -39,9 +39,9 @@ apk add television
 ## 📦  Debian-based (Debian, Ubuntu, Pop!_OS, Linux Mint, etc.)
 ```bash
 VER=`curl -s "https://api.github.com/repos/alexpasmantier/television/releases/latest" | grep '"tag_name":' | sed -E 's/.*"tag_name": "([^"]+)".*/\1/'`
-curl -LO https://github.com/alexpasmantier/television/releases/download/$VER/television_$VER-1_amd64.deb
+curl -LO https://github.com/alexpasmantier/television/releases/download/$VER/tv-$VER-x86_64-unknown-linux-musl.deb
 echo $VER
-sudo dpkg -i television_$VER-1_amd64.deb
+sudo dpkg -i tv-$VER-x86_64-unknown-linux-musl.deb
 ```
 
 ## 📦  Conda-forge (cross-platform)
