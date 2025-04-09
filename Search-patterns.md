@@ -1,4 +1,4 @@
-`television` uses a fuzzy matching algorithm to filter the list of entries. Its behavior depends on the input pattern you provide.
+Tv uses a fuzzy matching algorithm to filter the list of entries. Its behavior depends on the input pattern you provide.
 
 | Matcher | Pattern |
 | --- | :---: |
