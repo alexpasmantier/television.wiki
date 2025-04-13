@@ -14,3 +14,9 @@ Default keybindings are as follows:
 | <kbd>Esc</kbd> | Quit the application |
 
 These keybindings are all configurable (see [Configuration](Configuration-file)).
+
+# Keybindings Guide
+Following this are some configuration presets you can use for your bindings. Most of these will probably match an existing program.
+
+> [!NOTE]
+> **This list is maintained by the community, so feel free to contribute your own ideas too! 😊**
