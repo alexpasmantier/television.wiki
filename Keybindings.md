@@ -20,3 +20,14 @@ Following this are some configuration presets you can use for your bindings. Mos
 
 > [!NOTE]
 > **This list is maintained by the community, so feel free to contribute your own ideas too! 😊**
+
+## Emacs
+
+```toml
+# Television already has some pretty Emacsy keybinds.
+# This just makes them "Emacsier".
+[keybindings]
+scroll_preview_half_page_down = "alt-v"
+scroll_preview_half_page_up = "ctrl-v"
+toggle_remote_control = "alt-x" # Like execute-extended-command
+toggle_help = "ctrl-h"
