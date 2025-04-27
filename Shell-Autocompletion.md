@@ -42,56 +42,25 @@ Shell integration works by setting a dedicated shell keybinding that launches `t
 
 Which channel gets effectively chosen for different commands can be tweaked in the `shell_integration` section of the [configuration file](https://github.com/alexpasmantier/television/wiki/Configuration-file):
 ```toml
-[shell_integration.commands]
-"ls" = "dirs"
-"cat" = "files"
+[shell_integration.channel_triggers]
+"env" = ["export", "unset"]
+"dirs" = ["cd", "ls", "rmdir"]\
+"files" = ["mv", "cp", "vim"]
 ```
-Each key is a command that will trigger tv with the corresponding channel as value.
+
+Each key is a channel name and each value is a set of commands that should trigger that channel.
 
 Example: say you want the following prompts to trigger the following channels when pressing <CTRL-T>:
 - `git checkout` should trigger the `git-branches` channel
 - `ls` should trigger the `dirs` channel
-- `cat` should trigger the `files` channel
+- `cat` and `nano` should trigger the `files` channel
 
 You would add the following to your configuration file:
 ```toml
-[shell_integration.commands]
-"git checkout" = "git-branches"
-"ls" = "dirs"
-"cat" = "files"
-```
-
-The default configuration is as follows:
-
-```toml
-[shell_integration.commands]
-
-# environment variables
-"export" = "env"
-"unset" = "env"
-
-# dirs channel
-"cd" = "dirs"
-"ls" = "dirs"
-"rmdir" = "dirs"
-
-# files channel
-"cat" = "files"
-"less" = "files"
-"head" = "files"
-"tail" = "files"
-"vim" = "files"
-"bat" = "files"
-
-# git-branch channel
-"git checkout" = "git-branch"
-"git branch -d" = "git-branch"
-
-# docker-images channel
-"docker run" = "docker-images"
-
-# gitrepos channel
-"nvim" = "git-repos"
+[shell_integration.channel_triggers]
+"git-branches" = "git checkout"
+"dirs" = "ls"
+"files" = ["cat", "nano"]
 ```
 
 ### Automatically executing selection
