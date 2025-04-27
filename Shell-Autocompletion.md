@@ -44,7 +44,7 @@ Which channel gets effectively chosen for different commands can be tweaked in t
 ```toml
 [shell_integration.channel_triggers]
 "env" = ["export", "unset"]
-"dirs" = ["cd", "ls", "rmdir"]\
+"dirs" = ["cd", "ls", "rmdir"]
 "files" = ["mv", "cp", "vim"]
 ```
 
