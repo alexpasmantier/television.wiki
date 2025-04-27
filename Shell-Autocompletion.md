@@ -58,8 +58,8 @@ Example: say you want the following prompts to trigger the following channels wh
 You would add the following to your configuration file:
 ```toml
 [shell_integration.channel_triggers]
-"git-branches" = "git checkout"
-"dirs" = "ls"
+"git-branches" = ["git checkout"]
+"dirs" = ["ls"]
 "files" = ["cat", "nano"]
 ```
 
