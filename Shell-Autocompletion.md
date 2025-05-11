@@ -63,13 +63,50 @@ You would add the following to your configuration file:
 "files" = ["cat", "nano"]
 ```
 
-### Automatically executing selection
-The shell integration scripts can be obtained (and modified) by running:
+## Customizing shell integration scripts
+
+### Setting up the files
+
+To customize the default behavior of the shell integration scripts you can save them locally and source that file instead:
+
+Run the following command to make sure the destination directory exists, you can also store them wherever you like
 ```shell
-tv init zsh
+mkdir -p ~/.config/television/shell
 ```
 
-Uncommenting `zle accept-line` below will automatically execute the command when accepting a suggestion:
+*Note:* Remember to remove the line added in [Enabling Shell Integration](https://github.com/alexpasmantier/television/wiki/Shell-Autocompletion#enabling-shell-integration) to avoid sourcing the file twice.
+
+#### Zsh
+```shell
+tv init zsh > ~/.config/television/shell/integration.zsh
+echo 'source $HOME/.config/television/shell/integration.zsh' >> ~/.zshrc
+```
+
+#### Bash
+```shell
+tv init bash > ~/.config/television/shell/integration.bash
+echo 'source $HOME/.config/television/shell/integration.bash' >> ~/.bashrc
+```
+
+#### Fish
+```shell
+tv init fish > ~/.config/television/shell/integration.fish
+```
+
+Then add to your `is-interactive` block in your `~/.config/fish/config.fish` file.
+
+```fish
+source $HOME/.config/television/shell/integration.fish
+```
+
+For all shells you'll have to restart it (or similar) to integrate the changes.
+
+### Recipes
+
+#### Automatically executing selection
+
+Edit the `~/.config/television/shell/integration.zsh` file and add the following:
+
 ```zsh
 _tv_search() {
     emulate -L zsh
@@ -101,3 +138,25 @@ zle -N tv-search _tv_search
 bindkey '^T' tv-search
 ```
 
+Note: Uncommenting `zle accept-line` below will automatically execute the command when accepting a suggestion
+
+#### Open history channel with the most up to date version of the history file
+
+Edit the `~/.config/television/shell/integration.bash` file and replace the `tv_shell_history` function with the following (or rename to keep the default implementation):
+
+```bash
+function tv_shell_history() {
+  local current_prompt="${READLINE_LINE:0:$READLINE_POINT}"
+
+  local output=$(history -n && history -a && tv bash-history --input "$current_prompt")
+
+  if [[ -n $output ]]; then
+    READLINE_LINE=$output
+    READLINE_POINT=${#READLINE_LINE}
+  fi
+}
+# history -n  to read the current file, in case other sessions wrote some commands
+# history -a  to commit the current one
+```
+
+**WARNING:** committing the current history to file could have unintended consequences as a default, for example if the user was planning to run `history -c` to clear the current session (perhaps some commands have sensitive information)
