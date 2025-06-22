@@ -36,7 +36,7 @@ to your `is-interactive` block in your `~/.config/fish/config.fish` file and the
 
 
 ### Nushell
-To enable shell integration for nu, add:
+To enable shell integration for nu, add this to your `~/.config/nushell/config.nu` file:
 ```nu
 mkdir ($nu.data-dir | path join "vendor/autoload")
 tv init nu | save -f ($nu.data-dir | path join "vendor/autoload/tv.nu")
