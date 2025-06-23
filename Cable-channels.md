@@ -241,6 +241,21 @@ name = "task_complete"
 source_command = "task rc.defaultwidth:500 rc.defaultheight:1000 complete"
 preview_command = "task $(echo {} | awk '/([0-9a-f])/{ print $2 }')"
 ```
+## ⚙️ Env
+### 🍿 `environment variables`
+
+These allow you to get a closer look at $PATH and its contents.
+
+```toml
+[[cable_channel]]
+name = "path"
+source_command = "tr ':' '\n' <<< $PATH"
+preview_command = "ls {0}"
+
+[[cable_channel]]
+name = "bin"
+source_command = "ls $(tr ':' ' ' <<< $PATH)"
+```
 
 These aliases will allow you to edit the resulting task: 
 
