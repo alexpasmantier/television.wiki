@@ -1,3 +1,6 @@
+## Warning: everything below is applicable for tv < 0.12 only
+
+
 > _Tired of broadcast television? Want to watch your favorite shows on demand? television has you covered with cable channels. Cable channels are channels that are not built-in to television but are instead provided by the community._
 
 Installing cable channels is as simple as creating provider files in your configuration folder.
